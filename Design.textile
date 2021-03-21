@@ -9,4 +9,13 @@ h2. Future Design
 * Parameters: Configuration for gadget program
 * Logging:
 
+h3. Plan A: Subtype of Application
+
+```
+public class GadgetApplication extends Application {
+}
+```
+
+
+
 
